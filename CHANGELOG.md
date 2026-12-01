@@ -1,3 +1,43 @@
+# Release v0.10.4
+
+**Release Date:** 2026-12-01
+**Previous Version:** v0.10.3
+
+## 🚀 What's New
+
+
+## 📦 Bundle Information
+
+- **Bundle Size:** 1.36MB (1428615 bytes)
+- **Integrity Hash:** `2f56530198929de6...`
+- **Format:** ES Modules for GitHub Actions
+- **Target:** Node.js 20+
+- **Source Maps:** Included for debugging
+- **Distribution:** Files included in repository at tagged version
+
+## 🚀 Usage
+
+```yaml
+- name: SST Operations
+  uses: kodehort/sst-ops-action@v0.10.4
+  with:
+    operation: deploy  # deploy, diff, or remove
+    stage: production
+    token: ${{ secrets.GITHUB_TOKEN }}
+```
+
+## 🔗 Links
+
+- [Full Changelog](https://github.com/kodehort/sst-ops-action/compare/v0.10.3...v0.10.4)
+- [Documentation](https://github.com/kodehort/sst-ops-action/blob/v0.10.4/README.md)
+- [Action Marketplace](https://github.com/marketplace/actions/sst-operations)
+
+---
+
+**Full Changelog**: https://github.com/kodehort/sst-ops-action/compare/v0.10.3...v0.10.4
+
+---
+
 # Release v0.10.3
 
 **Release Date:** 2026-09-24

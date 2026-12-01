@@ -1,15 +1,15 @@
 {
   "arch": "x64",
-  "buildTimestamp": "2026-09-24T22:37:41.184Z",
+  "buildTimestamp": "2026-12-01T08:09:28.757Z",
   "bundleSize": 1428615,
   "bundleSizeMB": "1.36",
   "bunVersion": "1.4.2",
   "format": "es",
-  "integrity": "95355989f31ef1c384a50f8d98ddf35c2765f9073d0d2c8645ff67e055aea525",
+  "integrity": "2f56530198929de6f654fc957664124daae40cc654fdb68f977e066fb0ee9d1b",
   "minified": true,
   "platform": "linux",
   "sourcemap": true,
   "target": "node24",
   "treeshaken": true,
-  "version": "0.10.3"
+  "version": "0.10.4"
 }
